@@ -12,9 +12,9 @@ The program is developed for Windows, GNU / Linux, and other Unix-like systems s
 
 Versions for Windows come in the form of an installer. Install the program and run through the self-explanatory menu.
 
-[32-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-32bit-install.exe)
+[32-bit installer - in development]()
 
-[64-bit installer 0.9.11.1](https://github.com/scantailor/scantailor/releases/download/RELEASE_0_9_11_1/scantailor-0.9.11.1-64bit-install.exe)
+[64-bit installer - in development]()
 
 ### For GNU / Linux and Mac OS X
 
