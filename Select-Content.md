@@ -8,7 +8,7 @@ If areas are identified incorrectly, you can tweak individual pages manually by 
 
 [Back to the user manual](User-Guide)
 
-[Go to the next stage] (Page-Layout)
+[Go to the next stage](Page-Layout)
 
 ## Links to all other stages: 
 
