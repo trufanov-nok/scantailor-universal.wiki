@@ -5,25 +5,26 @@
 All requisites should be available for your distribution. The most important are:
 * The basic program build tools. On Ubuntu and Debian these are available in the meta-package build-essential.  On other distributions, you may need to install the GNU C++ compiler separately.  The package is going to have c++ or g++ in its name.  If you can't find the equivalent of build-essential meta-package for your distribution, be sure to install the "make" utility as well.
 * CMake, the cross platform build system.
-* Qt version 4.4.0 or higher (but Qt version 5.x won't work). If you have KDE 4.1 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package libqt4-dev on Ubuntu and Debian.  Generally, developer packages have the -dev or -devel suffix.
+* Qt version 5.x . If you have KDE Plasma 5 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package qt5-default on Ubuntu and Debian.  But generally, developer packages have the -dev or -devel suffix.
 * Several more developer packages:
 
 These are the package names on Debian and Ubuntu, find the similar ones for your distribution. For Fedora, use "-devel" instead of "-dev" as suffix and drop the version numbers.
 
 Package    | Version  | Possible Package Names
 -----------|----------|-----------------------
-libjpeg    | any      | libjpeg62-dev <br/> Fedora: libjpeg-turbo-devel
+libjpeg    | any      | libjpeg-dev <br/> Fedora: libjpeg-turbo-devel
 zlib       | any      | zlib1g-dev
-libpng     | any      | libpng12-dev
-libtiff    | any      | libtiff4-dev
-libboost   | >= 1.35  | libboost1.40-all-dev <br/> boost-libs <br/> (if that fails, try: libboost1.55-all-dev)
-libxrender | any      | libxrender-dev <br/> libXrender-devel
+libpng     | any      | libpng-dev
+libtiff    | any      | libtiff5-dev
+libboost   | >= 1.35  | libboost-all-dev <br/> boost-libs <br/> (if that fails, try: libboost1.62-all-dev)
 
 
 ### Configuration
 
-Open a console window and go to the directory that contains the scantailor sources.  From there, run the following (notice the dot at the end):
-<pre>cmake .</pre> 
+Open a console window and go to the directory that contains the scantailor sources.  From there, run the following (notice the dots at the end):
+<pre>mkdir build
+cd build
+cmake ..</pre> 
 
 There will be lots of messages from cmake ending with:
 <pre>
@@ -42,8 +43,40 @@ make
 sudo make install
 </pre>
 
+(before installation step you may want to run tests with)
+<pre>make test</pre>
 
-## Building on Mac OS X
+### Uninstallation
+
+<pre>
+sudo make uninstall
+</pre>
+
+### Example
+
+```
+# get compilators and buildchain
+sudo apt install cmake gcc g++
+# get requiredlibraries
+sudo apt install qt5-default libtiff5-dev libjpeg-dev libpng-dev libboost-all-dev
+# get git
+sudo apt install git
+
+# move to temporary folder
+cd /tmp
+# getting sourcecode from master branch and storing it in /tmp/scantailor
+git clone https://github.com/trufanov-nok/scantailor.git
+
+mkdir ./scantailor/build
+cd ./scantailor/build
+# building sourcecode and testing the app
+cmake ..
+make && make test
+# installing to /usr/local/bin/
+sudo make install
+```
+
+## Building on Mac OS X (outdated instructions)
 
 ### MacPorts
 
