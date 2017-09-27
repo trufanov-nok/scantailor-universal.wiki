@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Roadmap 1.0]]
 - [[User Guide]]
   - [Installation](https://github.com/trufanov-nok/scantailor/wiki/Building-from-Source-Code-on-Linux-and-Mac-OS-X)
   - [Quick Start](https://github.com/trufanov-nok/scantailor/wiki/Quick-Start-Guide)
