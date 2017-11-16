@@ -1,5 +1,3 @@
-# Translators Guide
-
 Scan Tailor uses Qt localization system to change UI language.
 It looks for translation files named "scantailor_xx.qm" where "xx" is a country code. The search is performed in several folders which are platform-specific. For linux it's "./share/scantailor-universal/translations" in "/usr/" or "/usr/local". For Windows it's an application folder.
 
@@ -9,7 +7,7 @@ It looks for translation files named "scantailor_xx.qm" where "xx" is a country 
 
 Better approach would be usage of Qt Linguist tool from Qt framework to translate *.ts files. In this case you could compile them into *.qm files y yourself, copy them to Scan Tailor translations folder, select your language in application's settings and test them. Sometimes lines could be too long, etc.
 
-Qt Linguist could be obtained from `qttools5-dev-tools` package for Linux machine or download online installer [here](https://www1.qt.io/download-open-source/) for any other platform.
+Qt Linguist could be obtained from `qttools5-dev-tools` package for Linux machine or download installer [here](https://github.com/lelegard/qtlinguist-installers/releases) for Win or Mac. (there is no official lightweight Linguist redistributable as descried [here](https://bugreports.qt.io/browse/QTBUG-55936))
 
 Detailed description could be could found in official [Qt Linguist translator's manual](http://doc.qt.io/qt-5/linguist-translators.html).
 _Note:_ even if you can produce *.qm files by yourself, project maintainers will need translated *.ts sources instead. *.qm files are compiled by them while creation of the Scant Tailor distribution package.
