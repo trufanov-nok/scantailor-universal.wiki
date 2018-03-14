@@ -14,3 +14,5 @@ Detailed description could be could found in official [Qt Linguist translator's 
 
 _Note:_ even if you can produce *.qm files by yourself, project maintainers will need translated *.ts sources instead. *.qm files are compiled by them while creation of the Scant Tailor distribution package.  
 _Note:_ translation files from other versions of ST could be copied to ST Universal, and it will try to load them, but due to major changes in UI and names of controls it won't find a translation for most of its interface in them.
+
+_Note_: Few controls like dialog buttons are not translated by application itself because they're a part of bigger Qt control. Thus they use Qt framework's localization files instead of ST localization files. To display them in your language too you'll need to find `qtbase_xx.qm` (where `xx` is your language code) file in Qt 5.6.x (or later) distributive and just copy it in /translations folder too. Don't bother with that if you're a Linux user. If you're contributing .ts file to project - project maintainer will do this for you.
