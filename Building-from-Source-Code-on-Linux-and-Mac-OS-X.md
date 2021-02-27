@@ -10,14 +10,15 @@ All requisites should be available for your distribution. The most important are
 
 These are the package names on Debian and Ubuntu, find the similar ones for your distribution. For Fedora, use "-devel" instead of "-dev" as suffix and drop the version numbers.
 
-Package    | Version  | Possible Package Names
------------|----------|-----------------------
-libjpeg    | any      | libjpeg-dev <br/> Fedora: libjpeg-turbo-devel
-zlib       | any      | zlib1g-dev
-libpng     | any      | libpng-dev
-libtiff    | any      | libtiff5-dev
-libboost   | >= 1.35  | libboost-all-dev <br/> boost-libs <br/> (if that fails, try: libboost1.62-all-dev)
-
+Package      | Version  | Possible Package Names
+-------------|----------|-----------------------
+libjpeg      | any      | libjpeg-dev <br/> Fedora: libjpeg-turbo-devel
+zlib         | any      | zlib1g-dev
+libpng       | any      | libpng-dev
+libtiff      | any      | libtiff5-dev
+libboost     | >= 1.35  | libboost-all-dev <br/> boost-libs <br/> (if that fails, try: libboost1.62-all-dev)
+libcanberra  | >= 0.30  | libcanberra-dev
+libopenjp2-7 | >= 2.3   | libopenjp2-7-dev (optional)
 
 ### Configuration
 
@@ -58,7 +59,7 @@ sudo make uninstall
 # get compilators and buildchain
 sudo apt install cmake gcc g++
 # get requiredlibraries
-sudo apt install qt5-default qttools5-dev libtiff5-dev libjpeg-dev libpng-dev libboost-all-dev
+sudo apt install qt5-default qttools5-dev libtiff5-dev libjpeg-dev libpng-dev libboost-all-dev libcanberra-dev libopenjp2-7-dev
 # get git
 sudo apt install git
 
