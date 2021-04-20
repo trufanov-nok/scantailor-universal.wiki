@@ -66,7 +66,7 @@ sudo apt install git
 # move to temporary folder
 cd /tmp
 # getting sourcecode from master branch and storing it in /tmp/scantailor
-git clone https://github.com/trufanov-nok/scantailor.git
+git clone --recurse-submodules https://github.com/trufanov-nok/scantailor.git
 
 mkdir ./scantailor/build
 cd ./scantailor/build
