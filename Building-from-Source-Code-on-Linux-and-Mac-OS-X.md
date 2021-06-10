@@ -59,7 +59,7 @@ sudo make uninstall
 # get compilators and buildchain
 sudo apt install cmake gcc g++
 # get requiredlibraries
-sudo apt install qt5-default qttools5-dev libtiff5-dev libjpeg-dev libpng-dev libboost-all-dev libcanberra-dev libopenjp2-7-dev
+sudo apt install qt5-default libqt5svg5-dev qttools5-dev libtiff5-dev libjpeg-dev libpng-dev libboost-all-dev libcanberra-dev libopenjp2-7-dev
 # get git
 sudo apt install git
 
