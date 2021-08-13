@@ -20,6 +20,12 @@ libboost     | >= 1.35  | libboost-all-dev <br/> boost-libs <br/> (if that fails
 libcanberra  | >= 0.30  | libcanberra-dev
 libopenjp2-7 | >= 2.3   | libopenjp2-7-dev (optional)
 
+### Getting sources
+
+ScanTailor Universal is using some submodules which sources are required to build it. To get sources with all submodules you should clone the ScanTailor project with:  
+`git clone --recurse-submodules https://github.com/trufanov-nok/scantailor.git`  
+Note the *--recurse-submodules* parameter.
+
 ### Configuration
 
 Open a console window and go to the directory that contains the scantailor sources.  From there, run the following (notice the dots at the end):
