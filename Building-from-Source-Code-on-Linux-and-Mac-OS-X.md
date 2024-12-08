@@ -5,7 +5,7 @@
 All requisites should be available for your distribution. The most important are:
 * The basic program build tools. On Ubuntu and Debian these are available in the meta-package build-essential.  On other distributions, you may need to install the GNU C++ compiler separately.  The package is going to have c++ or g++ in its name.  If you can't find the equivalent of build-essential meta-package for your distribution, be sure to install the "make" utility as well.
 * CMake, the cross platform build system.
-* Qt version 5.x . If you have KDE Plasma 5 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package qt5-default on Ubuntu and Debian.  But generally, developer packages have the -dev or -devel suffix.
+* Qt version 5.x . If you have KDE Plasma 5 or later installed then you will have the runtime libraries but you may have to install the header files and utilities. These are in the package qt5-default on Ubuntu and Debian. On some distros (e.g. Mint) you would also need to install the qttools5-dev package.  But generally, developer packages have the -dev or -devel suffix.
 * Several more developer packages:
 
 These are the package names on Debian and Ubuntu, find the similar ones for your distribution. For Fedora, use "-devel" instead of "-dev" as suffix and drop the version numbers.
